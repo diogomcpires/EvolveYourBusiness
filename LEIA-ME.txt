@@ -1,2 +1,2 @@
-Ficheiros temporários para o agendamento de janeiro de 2027 no Metricool.
-Este ramo pode ser apagado depois de 30 de janeiro.
+Ficheiros temporários para o agendamento de janeiro e fevereiro de 2027 no Metricool.
+Este ramo pode ser apagado depois de 27 de fevereiro.
