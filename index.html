@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Google, Sites, Redes Sociais e Cartões NFC | EvolveYourBusiness</title>
-<meta name="description" content="Ajudamos o seu negócio a aparecer no Google e nas redes sociais: perfil do Google, site profissional, reels e cartões NFC para avaliações. Para todo o país.">
+<meta name="description" content="Peça uma análise e um orçamento grátis. Ajudamos o seu negócio a aparecer no Google e nas redes sociais: perfil do Google, site profissional, reels e cartões NFC. Para todo o país.">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#0A1020">
 <meta property="og:title" content="EvolveYourBusiness · Google, Sites, Redes e Cartões NFC">
-<meta property="og:description" content="Apareça no Google e nas redes sociais. Sites desde 590 € ou 150 € + 25 €/mês, perfil do Google em ordem por 180 €, reels a 75 € e cartões NFC desde 18 €.">
+<meta property="og:description" content="Análise e orçamento grátis para o seu negócio: Google, site, redes sociais, reels e cartões NFC. Falamos consigo antes de decidir.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_PT">
 <link rel="canonical" href="https://evolveyourbusiness.pt/">
@@ -101,6 +101,7 @@ p{margin:0}
 .hero h1 em{font-style:normal;color:var(--tram)}
 .lead{font-size:clamp(16.5px,1.5vw,19px);line-height:1.6;color:var(--on-hero-muted);max-width:34em;margin-top:22px}
 .hero__cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.hero__note{margin-top:14px;max-width:34em;font:500 14.5px/1.5 var(--f-body);color:var(--on-hero-muted)}
 .hero__facts{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:30px;padding:22px 0 0;list-style:none;border-top:1px solid var(--on-hero-line);font:500 13px/1.3 var(--f-mono);color:var(--on-hero-muted)}
 .hero__facts li{display:inline-flex;align-items:center;gap:8px}
 .hero__facts .ic{color:var(--tram);width:16px;height:16px}
@@ -383,7 +384,7 @@ p{margin:0}
 .plan > p{font-weight:600;font-size:17px}
 .plan .ticks{margin:0}
 .plan--feat .ticks .ic{color:var(--tram)}
-.plan .btn{justify-self:start;margin-top:6px}
+.plan .btn{justify-self:start;margin-top:6px;white-space:normal;text-align:center;line-height:1.25}
 .plan__fine{margin:0;font-size:14px;line-height:1.5;color:var(--muted)}
 .nego--mes{margin-top:8px;color:var(--ink)}
 .boards{display:grid;gap:20px;margin-top:20px}
@@ -420,6 +421,7 @@ p{margin:0}
 .form legend span{font:500 12px/1 var(--f-mono);color:var(--cobalt);letter-spacing:.1em;margin-right:8px}
 .chips{display:flex;flex-wrap:wrap;gap:10px}
 .chip{position:relative;cursor:pointer}
+@media (max-width:559px){#kinds{display:grid;grid-template-columns:1fr 1fr}#kinds .chip span{height:100%}}
 .chip input{position:absolute;opacity:0;width:1px;height:1px}
 .chip span{display:flex;flex-direction:column;gap:3px;padding:11px 15px;border-radius:14px;border:1.5px solid var(--line);background:var(--paper);font-weight:700;font-size:15px;line-height:1.2;transition:border-color .15s, background-color .15s}
 .chip span small{font-weight:600;font-size:13px;color:var(--muted)}
@@ -531,7 +533,7 @@ p{margin:0}
       <a href="#como">Como funciona</a>
       <a href="#faq">Dúvidas</a>
     </nav>
-    <a class="btn btn--ink btn--sm" href="#pedido">Fazer pedido</a>
+    <a class="btn btn--ink btn--sm" href="#pedido">Orçamento grátis</a>
   </div>
 </header>
 
@@ -544,9 +546,10 @@ p{margin:0}
         <h1>Um toque no balcão. <em>Mais uma avaliação</em> no Google.</h1>
         <p class="lead">Hoje, os clientes encontram-no primeiro no telemóvel: pesquisam, comparam avaliações e veem vídeos antes de escolher onde ir. Pomos o seu perfil do Google em ordem, fazemos o site, tratamos das redes sociais e damos-lhe cartões NFC para pedir avaliações num toque.</p>
         <div class="hero__cta">
-          <a class="btn btn--tram" href="#precos">Ver packs e preços <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn--tram" href="#pedido">Pedir análise e orçamento grátis <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           <a class="btn btn--line" data-wa="geral" href="#pedido" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg> Falar no WhatsApp</a>
         </div>
+        <p class="hero__note">Sem compromisso. Falamos consigo por WhatsApp ou telefone antes de qualquer decisão.</p>
         <div class="hero__services">
           <a class="svc" href="#google">
             <span class="svc__ic"><svg class="ic" aria-hidden="true"><use href="#i-search"/></svg></span>
@@ -668,8 +671,8 @@ p{margin:0}
             <div><small>Google em dia</small><strong><span data-price="googleMonth">60 €</span><i>/mês</i></strong><span class="nego">Mínimo <span data-cfg="minServ">3</span> meses</span></div>
           </div>
           <div class="reel-btns">
-            <a class="btn btn--tram" href="#pedido" data-pick="google">Quero aparecer no Google <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-            <a class="btn btn--ghost" href="#pedido" data-wa="analise"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>Análise grátis</a>
+            <a class="btn btn--tram" href="#pedido" data-pick="google">Pedir análise e orçamento grátis <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a class="btn btn--ghost" href="#pedido" data-wa="analise"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>Falar no WhatsApp</a>
           </div>
         </div>
         <p class="honest"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span><b>Ninguém pode garantir o 1.º lugar:</b> quem decide a ordem é o Google. O que garantimos é o trabalho feito e o resultado medido.</span></p>
@@ -707,7 +710,7 @@ p{margin:0}
         </ul>
         <div class="sites__price">
           <div><small>Desde</small><strong data-price="site">590 €</strong><span class="nego">Orçamento à medida</span><span class="nego nego--mes">ou <span data-price="entry">150 €</span> + <span data-price="month">25 €</span>/mês</span></div>
-          <a class="btn btn--ink" href="#pedido" data-pick="site">Pedir site <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn--ink" href="#pedido" data-pick="site">Pedir análise e orçamento grátis <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           <div class="perks"><span><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>De uma vez ou por mês</span><span><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Sem mensalidades obrigatórias</span><span><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>3 meses de alterações incluídos</span></div>
         </div>
       </div>
@@ -897,8 +900,8 @@ p{margin:0}
             <div><small>Redes em dia</small><strong><span data-price="social">290 €</span><i>/mês</i></strong><span class="nego">4 reels + 4 publicações</span></div>
           </div>
           <div class="reel-btns">
-            <a class="btn btn--tram" href="#pedido" data-pick="reels">Pedir reel <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-            <a class="btn btn--ghost" href="#pedido" data-pick="redes" data-r="redes">Quero as redes em dia</a>
+            <a class="btn btn--tram" href="#pedido" data-pick="redes">Pedir análise e orçamento grátis <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a class="btn btn--ghost" href="#pedido" data-wa="geral" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>Falar no WhatsApp</a>
           </div>
         </div>
       </div>
@@ -922,8 +925,8 @@ p{margin:0}
     <div class="wrap">
       <div class="sec__head">
         <span class="eyebrow">Packs e preços</span>
-        <h2>Preços claros. Escolha o pack que serve o seu espaço.</h2>
-        <p>Pode pagar o site de uma vez ou por mês. Nos dois casos, vê um protótipo antes de decidir.</p>
+        <h2>Preços claros. O valor certo vem no orçamento grátis.</h2>
+        <p>Comece pela análise e pelo orçamento grátis: dizemos-lhe o que faz falta ao seu negócio e só depois decide. O site pode ser pago de uma vez ou por mês.</p>
       </div>
 
       <div class="plans">
@@ -937,7 +940,7 @@ p{margin:0}
             <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Menu, serviços, galeria e contactos</li>
             <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Ligação às suas redes sociais</li>
           </ul>
-          <a class="btn btn--ghost" href="#pedido" data-pick="site" data-pay="unico">Pedir site</a>
+          <a class="btn btn--ghost" href="#pedido" data-pick="site" data-nota="pagamento único">Pedir análise e orçamento grátis</a>
         </article>
         <article class="plan">
           <div class="plan__top"><span class="plan__name">Site por mês</span></div>
@@ -950,7 +953,7 @@ p{margin:0}
             <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Resumo mensal das visitas</li>
           </ul>
           <p class="plan__fine">Os <span data-price="entry">150 €</span> são pagos na publicação. Alterações grandes têm orçamento à parte.</p>
-          <a class="btn btn--ghost" href="#pedido" data-pick="site" data-pay="mes">Quero pagar por mês</a>
+          <a class="btn btn--ghost" href="#pedido" data-pick="site" data-nota="por mês">Pedir análise e orçamento grátis</a>
         </article>
         <article class="plan plan--feat">
           <div class="plan__top"><span class="plan__name">Pack completo</span><span class="badge">Recomendado</span></div>
@@ -962,7 +965,7 @@ p{margin:0}
             <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Perfil do Google em ordem, medido antes e depois</li>
             <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>2 cartões NFC à escolha, programados e testados</li>
           </ul>
-          <a class="btn btn--tram" href="#pedido" data-pick="completo">Quero o pack completo <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn--tram" href="#pedido" data-pick="site google cartoes" data-nota="pack completo">Pedir análise e orçamento grátis</a>
         </article>
       </div>
 
@@ -972,12 +975,11 @@ p{margin:0}
             <h3>Aparecer no Google</h3>
             <p>O seu perfil em ordem e, se quiser, sempre atualizado.</p>
             <table class="board"><caption class="sr">Preços do perfil do Google</caption><tbody><tr><th scope="row">Google em ordem<small>Uma vez. Perfil completo, fotografias, respostas em atraso, 1 cartão NFC e medição antes e depois</small></th><td data-price="google">180 €</td></tr><tr><th scope="row">Google em dia<small>4 publicações no perfil, respostas às avaliações, horários e feriados, resumo mensal</small></th><td class="nb"><span data-price="googleMonth">60 €</span><i>/mês</i></td></tr></tbody></table>
-            <a class="btn btn--ghost" href="#pedido" data-pick="google" style="margin-top:14px">Pedir <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </div>
           <div class="quote">
-            <strong>Análise grátis</strong>
-            <p>Diga-nos o nome do seu negócio. Vemos em que lugar aparece no Google e o que falta no perfil, sem compromisso.</p>
-            <a class="btn btn--tram" href="#" data-wa="analise"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>Pedir análise grátis</a>
+            <strong>Análise e orçamento grátis</strong>
+            <p>Diga-nos o nome do seu negócio. Vemos em que lugar aparece no Google, o que falta no perfil e quanto custa resolver, sem compromisso.</p>
+            <a class="btn btn--tram" href="#pedido" data-pick="google">Pedir análise e orçamento grátis</a>
           </div>
         </div>
         <div class="boardbox boardbox--wide">
@@ -985,12 +987,11 @@ p{margin:0}
             <h3>Reels e redes sociais</h3>
             <p>A partir dos vídeos que grava no seu espaço, para Instagram, TikTok e Facebook.</p>
             <table class="board"><caption class="sr">Preços dos reels e das redes sociais</caption><tbody><tr><th scope="row">1 reel<small>Gancho, cortes, transições, textos animados e o seu contacto no final</small></th><td data-price="reel">75 €</td></tr><tr><th scope="row">4 reels por mês<small>Um por semana, prontos a publicar</small></th><td class="nb"><span data-price="reelPack">240 €</span><i>/mês</i></td></tr><tr><th scope="row">Redes em dia<small>4 reels + 4 publicações, textos e agendamento em 2 redes. Aprova o calendário antes de sair</small></th><td class="nb"><span data-price="social">290 €</span><i>/mês</i></td></tr></tbody></table>
-            <a class="btn btn--ghost" href="#pedido" data-pick="redes" data-r="redes" style="margin-top:14px">Pedir <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </div>
           <div class="quote">
             <strong>Google + redes em dia</strong>
             <p>Tratamos de tudo todos os meses por <span data-price="socialGoogle">330 €</span>/mês, em vez de <span id="juntos">350 €</span>. Mínimo de <span data-cfg="minServ">3</span> meses.</p>
-            <a class="btn btn--tram" href="#pedido" data-pick="redes" data-r="tudo">Quero os dois <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a class="btn btn--tram" href="#pedido" data-pick="redes google">Pedir análise e orçamento grátis</a>
           </div>
         </div>
       </div>
@@ -1005,8 +1006,8 @@ p{margin:0}
           <p>Para restaurantes e espaços com várias mesas.</p>
           <div class="quote">
             <strong>Orçamento à medida</strong>
-            <p>O preço depende da quantidade e das plataformas que escolher. Diga-nos quantos cartões precisa e enviamos o preço por WhatsApp.</p>
-            <a class="btn btn--tram" href="#" data-wa="orcamento"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>Pedir orçamento por WhatsApp</a>
+            <p>O preço depende da quantidade e das plataformas que escolher. Diga-nos quantos precisa e para onde: a análise e o orçamento são grátis.</p>
+            <a class="btn btn--tram" href="#pedido" data-pick="cartoes" data-nota="5 ou mais">Pedir análise e orçamento grátis</a>
           </div>
         </div>
       </div>
@@ -1036,9 +1037,9 @@ p{margin:0}
         <h2>Um serviço detalhado, do primeiro contacto à entrega.</h2>
       </div>
       <ol class="steps">
-        <li><span class="n">1</span><h3>Fale connosco</h3><p>Conte-nos o que o seu negócio precisa, por WhatsApp ou email. Analisamos tudo consigo, sem compromisso.</p></li>
-        <li><span class="n">2</span><h3>Recebe um protótipo</h3><p>Preparamos logo um primeiro protótipo, ou a pré-visualização do reel, à medida do seu negócio, para ver como vai ficar.</p></li>
-        <li><span class="n">3</span><h3>Dá a sua opinião</h3><p>Diga-nos o que gosta e o que quer mudar. Fazemos os ajustes antes de finalizar.</p></li>
+        <li><span class="n">1</span><h3>Pede a análise e o orçamento</h3><p>É grátis e sem compromisso. Basta o nome do negócio e o que procura, por WhatsApp.</p></li>
+        <li><span class="n">2</span><h3>Falamos consigo</h3><p>Mostramos-lhe como aparece no Google, no site e nas redes, o que falta e quanto custa. Por mensagem ou por telefone, como preferir.</p></li>
+        <li><span class="n">3</span><h3>Vê antes de decidir</h3><p>Preparamos um protótipo do site, ou a pré-visualização do reel, e mudamos o que quiser antes de finalizar.</p></li>
         <li><span class="n">4</span><h3>Entregamos</h3><p>O site fica online, pronto a partilhar. Os cartões seguem por correio, programados e testados, e os reels chegam prontos a publicar. No Google e nas redes, recebe um resumo todos os meses.</p></li>
       </ol>
     </div>
@@ -1048,63 +1049,41 @@ p{margin:0}
   <section class="sec sec--surface" id="pedido">
     <div class="wrap">
       <div class="sec__head">
-        <span class="eyebrow">Fazer pedido</span>
-        <h2>Monte o seu pedido em 30 segundos.</h2>
-        <p>Escolha o que precisa e envie-nos o resumo pelo WhatsApp. Respondemos com a confirmação e os próximos passos.</p>
+        <span class="eyebrow">Sem compromisso</span>
+        <h2>Peça a sua análise e o seu orçamento grátis.</h2>
+        <p>São três perguntas. Vemos como o seu negócio aparece no telemóvel de quem procura e falamos consigo antes de qualquer decisão.</p>
       </div>
 
       <div class="builder">
         <form class="form" id="order" novalidate>
           <fieldset>
-            <legend><span>01</span>O que procura?</legend>
-            <div class="chips" id="kinds"></div>
-          </fieldset>
-          <fieldset id="f-pay" hidden>
-            <legend><span>02</span>Como prefere pagar?</legend>
-            <div class="chips" id="pays"></div>
-            <p class="hint" id="pay-hint"></p>
-          </fieldset>
-          <fieldset id="f-google" hidden>
-            <legend><span>02</span>O que prefere?</legend>
-            <div class="chips" id="googles"></div>
-            <p class="hint" id="google-hint"></p>
-          </fieldset>
-          <fieldset id="f-redes" hidden>
-            <legend><span>02</span>O que prefere?</legend>
-            <div class="chips" id="redes"></div>
-            <p class="hint" id="redes-hint"></p>
-          </fieldset>
-          <fieldset id="f-qty">
-            <legend><span>02</span>Quantos cartões?</legend>
-            <div class="chips" id="qtys"></div>
-          </fieldset>
-          <fieldset id="f-reels" hidden>
-            <legend><span>02</span>Quantos reels?</legend>
-            <div class="chips" id="reelqty"></div>
-            <div class="fields" id="reel-month" hidden>
-              <label for="reels-n">Quantos reels por mês?<input id="reels-n" name="reels-n" type="number" inputmode="numeric" min="2" max="60" placeholder="Ex.: 8"></label>
-            </div>
-            <p class="hint">Depois envia-nos os vídeos pelo WhatsApp. Pode gravar só com o telemóvel.</p>
-          </fieldset>
-          <fieldset id="f-plat">
-            <legend><span>03</span>Para que plataformas?</legend>
-            <div class="chips" id="plats"></div>
-            <p class="hint" id="plat-hint">Escolha uma ou mais. Pode misturar no mesmo pack.</p>
-          </fieldset>
-          <fieldset>
-            <legend><span>04</span>O seu negócio</legend>
+            <legend><span>01</span>O seu negócio</legend>
             <div class="fields">
               <label for="biz">Nome do negócio<input id="biz" name="biz" type="text" autocomplete="organization" placeholder="Ex.: Café Central"></label>
               <label for="loc">Localidade<input id="loc" name="loc" type="text" autocomplete="address-level2" placeholder="Ex.: Braga"></label>
             </div>
           </fieldset>
+          <fieldset>
+            <legend><span>02</span>O que procura?</legend>
+            <div class="chips" id="kinds"></div>
+            <p class="hint">Pode escolher mais do que um.</p>
+          </fieldset>
+          <fieldset>
+            <legend><span>03</span>Como prefere falar connosco?</legend>
+            <div class="chips" id="falas"></div>
+            <div class="chips" id="horas" hidden></div>
+          </fieldset>
         </form>
 
-        <aside class="summary" aria-live="polite">
-          <h3>Resumo do pedido</h3>
-          <div class="summary__total"><strong id="sum-total">51 €</strong><span id="sum-note">total</span></div>
-          <ul id="sum-list"></ul>
-          <pre class="msg" id="sum-msg"></pre>
+        <aside class="summary">
+          <h3>O que recebe</h3>
+          <div class="summary__total"><strong>Grátis</strong><span>sem compromisso</span></div>
+          <ul>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>Uma análise do que os clientes veem no Google, no site e nas redes</span></li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>Um orçamento por escrito, só com o que lhe faz falta</span></li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>Uma conversa connosco para tirar dúvidas</span></li>
+          </ul>
+          <pre class="msg" id="sum-msg" aria-live="polite"></pre>
           <div class="summary__btns">
             <a class="btn btn--tram" id="send-wa" href="#pedido" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg> Enviar pelo WhatsApp</a>
             <button class="btn btn--line" type="button" id="copy-msg">Copiar mensagem</button>
@@ -1115,6 +1094,7 @@ p{margin:0}
     </div>
   </section>
 
+
   <!-- FAQ -->
   <section class="sec" id="faq">
     <div class="wrap">
@@ -1124,6 +1104,10 @@ p{margin:0}
       </div>
       <div class="faq">
         <details open>
+          <summary>A análise e o orçamento são mesmo grátis?</summary>
+          <p>Sim, e sem compromisso. Vemos em que lugar aparece no Google, o que falta no perfil e como estão o site e as redes. Depois falamos consigo, por WhatsApp ou telefone, e enviamos o orçamento por escrito. Só avança se quiser.</p>
+        </details>
+        <details>
           <summary>Funciona em todos os telemóveis?</summary>
           <p>Os iPhone a partir do XS e a maioria dos Android leem NFC sem instalar nada. Para os restantes, o cartão tem um QR code: basta apontar a câmara.</p>
         </details>
@@ -1188,7 +1172,7 @@ p{margin:0}
     <div class="wrap">
       <h2>Apareça onde os seus clientes procuram.</h2>
       <div class="hero__cta">
-        <a class="btn btn--tram" href="#pedido">Fazer pedido <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn--tram" href="#pedido">Pedir análise e orçamento grátis <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
         <a class="btn btn--line" data-wa="geral" href="#pedido" target="_blank" rel="noopener">Falar no WhatsApp</a>
       </div>
     </div>
@@ -1225,7 +1209,7 @@ p{margin:0}
   </div>
 </footer>
 
-<a class="fab" data-wa="geral" href="#pedido" target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg></a>
+<a class="fab" data-wa="geral" href="#pedido" target="_blank" rel="noopener" aria-label="Pedir análise e orçamento grátis pelo WhatsApp"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg></a>
 
 <script>
 /* =========================================================
@@ -1247,7 +1231,6 @@ const CONFIG = {
   plan: 25,                            // plano mensal opcional de manutenção: "desde" por mês
   completo: 690,                       // pack completo: site + Google em ordem + 2 cartões ("desde")
   completoCards: 2,
-  quoteFrom: 5,                        // a partir daqui: orçamento à medida
   reel: 75,                            // edição de 1 reel
   reelPack: 240,                       // 4 reels por mês
   google: 180,                         // Google em ordem: pagamento único, com 1 cartão NFC
@@ -1259,17 +1242,7 @@ const CONFIG = {
 // packs pequenos: 1 cartão ao preço unitário, a partir de 2 ao preço "multi" cada
 CONFIG.small = [1,2,3,4].map(q => [q, q === 1 ? CONFIG.unit : q * CONFIG.multi]);
 
-const PLATFORMS = [
-  {id:'google',      name:'Google',      icon:'i-star'},
-  {id:'instagram',   name:'Instagram',   icon:'i-user'},
-  {id:'facebook',    name:'Facebook',    icon:'i-heart'},
-  {id:'tripadvisor', name:'TripAdvisor', icon:'i-pin'},
-  {id:'tiktok',      name:'TikTok',      icon:'i-play'},
-  {id:'whatsapp',    name:'WhatsApp',    icon:'i-chat'},
-  {id:'menu',        name:'Menu',        icon:'i-menu'}
-];
-
-const eur = n => n.toLocaleString('pt-PT') + ' €';
+const eur = n => n.toLocaleString('pt-PT') + '\u00a0€';
 const cards = n => n === 1 ? '1 cartão' : n + ' cartões';
 const waLink = text => 'https://wa.me/' + CONFIG.whatsapp + '?text=' + encodeURIComponent(text);
 const $ = s => document.querySelector(s);
@@ -1295,15 +1268,9 @@ document.querySelectorAll('[data-cfg]').forEach(el => { el.textContent = CONFIG[
 const each = (q,p) => Math.round(p / q * 100) / 100;
 const rows = list => list.map(([q,p]) => `<tr><th scope="row">${cards(q)}${q > 1 ? `<small>${eur(each(q,p))} cada</small>` : ''}</th><td>${eur(p)}</td></tr>`).join('');
 $('#t-small').innerHTML = rows(CONFIG.small);
-document.querySelectorAll('[data-wa="geral"]').forEach(a => {
-  a.href = waLink('Olá! Vi o vosso site e gostava de saber mais.\nNegócio: \nO que procuro (Google, site, redes sociais ou cartões NFC): ');
-});
-document.querySelectorAll('[data-wa="orcamento"]').forEach(a => {
-  a.href = waLink('Olá! Gostava de um orçamento para ' + CONFIG.quoteFrom + ' ou mais cartões NFC.\nQuantidade: \nPlataformas (Google, Instagram…): \nNegócio: ');
-  a.target = '_blank'; a.rel = 'noopener';
-});
-document.querySelectorAll('[data-wa="analise"]').forEach(a => {
-  a.href = waLink('Olá! Gostava da análise grátis do meu perfil no Google.\nNome do negócio: \nLocalidade: ');
+const PEDIDO = 'Olá! Gostava de pedir uma análise e um orçamento grátis.';
+document.querySelectorAll('[data-wa]').forEach(a => {
+  a.href = waLink(PEDIDO + '\n\nNegócio: \nLocalidade: \nO que procuro' + (a.dataset.wa === 'analise' ? ': aparecer no Google' : ' (Google, site, redes, reels ou cartões NFC): '));
   a.target = '_blank'; a.rel = 'noopener';
 });
 $('#year').textContent = new Date().getFullYear();
@@ -1324,168 +1291,65 @@ document.querySelectorAll('[data-copy]').forEach(btn => {
   });
 });
 
-/* construtor do pedido */
+/* pedido de análise e orçamento grátis */
 const KINDS = [
-  {id:'cartoes',  name:'Cartões NFC',     sub:'desde ' + eur(CONFIG.unit)},
-  {id:'google',   name:'Aparecer no Google', sub:eur(CONFIG.google) + ' ou ' + eur(CONFIG.googleMonth) + '/mês'},
-  {id:'site',     name:'Site',            sub:eur(CONFIG.site) + ' ou ' + eur(CONFIG.entry) + ' + ' + eur(CONFIG.month) + '/mês'},
-  {id:'redes',    name:'Redes sociais',   sub:'desde ' + eur(CONFIG.social) + '/mês'},
-  {id:'reels',    name:'Reels e TikToks', sub:eur(CONFIG.reel) + ' por reel'},
-  {id:'completo', name:'Pack completo',   sub:'site + Google + ' + CONFIG.completoCards + ' cartões · desde ' + eur(CONFIG.completo)}
+  {id:'google',  name:'Aparecer no Google', sub:'perfil e avaliações', msg:'aparecer no Google'},
+  {id:'site',    name:'Site',               sub:'novo ou renovado', msg:'site'},
+  {id:'redes',   name:'Redes sociais',      sub:'publicações e reels', msg:'redes sociais'},
+  {id:'reels',   name:'Edição de reels',    sub:'com os seus vídeos', msg:'edição de reels'},
+  {id:'cartoes', name:'Cartões NFC',        sub:'avaliações num toque', msg:'cartões NFC'},
+  {id:'naosei',  name:'Ainda não sei',      sub:'preciso de um conselho', msg:'ainda não sei'}
 ];
-const GOOGLES = [
-  {id:'ordem', name:'Google em ordem', sub:eur(CONFIG.google) + ', uma vez', hint:'Perfil completo, fotografias, respostas em atraso e 1 cartão NFC. Medimos o seu lugar antes e 30 dias depois.'},
-  {id:'dia',   name:'Google em dia',   sub:eur(CONFIG.googleMonth) + '/mês', hint:'Mínimo ' + CONFIG.minServ + ' meses. 4 publicações, respostas às avaliações, horários e feriados em dia, resumo mensal.'},
-  {id:'dois',  name:'Os dois',         sub:eur(CONFIG.google) + ' + ' + eur(CONFIG.googleMonth) + '/mês', hint:'Primeiro pomos o perfil em ordem. Depois mantemos tudo em dia, no mínimo ' + CONFIG.minServ + ' meses.'}
+const FALAS = [
+  {id:'whatsapp', name:'Por WhatsApp', msg:'por WhatsApp'},
+  {id:'telefone', name:'Por telefone', msg:'por telefone'}
 ];
-const REDES = [
-  {id:'redes', name:'Redes em dia',          sub:eur(CONFIG.social) + '/mês',       hint:'Mínimo ' + CONFIG.minServ + ' meses. 4 reels + 4 publicações por mês em 2 redes, com textos e agendamento.'},
-  {id:'tudo',  name:'Google + redes em dia', sub:eur(CONFIG.socialGoogle) + '/mês', hint:'Mínimo ' + CONFIG.minServ + ' meses. Redes em dia e Google em dia, tudo tratado todos os meses.'}
+const HORAS = [
+  {id:'manha', name:'De manhã',       msg:'de manhã'},
+  {id:'tarde', name:'À tarde',        msg:'à tarde'},
+  {id:'fim',   name:'Ao fim do dia',  msg:'ao fim do dia'}
 ];
-const REELS = [
-  {id:'1',      name:'1 reel',           sub:eur(CONFIG.reel)},
-  {id:'4',      name:'4 reels por mês',  sub:eur(CONFIG.reelPack) + '/mês'},
-  {id:'mensal', name:'Outra quantidade', sub:'falar connosco'}
-];
-const PAYS = [
-  {id:'unico', name:'Pagamento único', sub:'desde ' + eur(CONFIG.site)},
-  {id:'mes',   name:'Por mês',         sub:eur(CONFIG.entry) + ' + ' + eur(CONFIG.month) + '/mês'}
-];
-const PACKS = [...CONFIG.small, [CONFIG.quoteFrom, null]];   // null = orçamento à medida
-const qtyLabel = (q,p) => p == null ? q + ' ou mais' : cards(q);
-
-$('#kinds').innerHTML = KINDS.map((k,i) =>
-  `<label class="chip" for="kind-${k.id}"><input type="radio" name="kind" id="kind-${k.id}" value="${k.id}"${i===0?' checked':''}><span>${k.name}<small>${k.sub}</small></span></label>`).join('');
-$('#pays').innerHTML = PAYS.map((k,i) =>
-  `<label class="chip" for="pay-${k.id}"><input type="radio" name="pay" id="pay-${k.id}" value="${k.id}"${i===0?' checked':''}><span>${k.name}<small>${k.sub}</small></span></label>`).join('');
-const chips = (sel, nome, L) => { $(sel).innerHTML = L.map((k,i) =>
-  `<label class="chip" for="${nome}-${k.id}"><input type="radio" name="${nome}" id="${nome}-${k.id}" value="${k.id}"${i===0?' checked':''}><span>${k.name}<small>${k.sub}</small></span></label>`).join(''); };
-chips('#googles', 'google', GOOGLES);
-chips('#redes', 'redes', REDES);
-$('#qtys').innerHTML = PACKS.map(([q,p]) =>
-  `<label class="chip" for="qty-${q}"><input type="radio" name="qty" id="qty-${q}" value="${q}"${q===3?' checked':''}><span>${qtyLabel(q,p)}<small>${p == null ? 'orçamento' : eur(p)}</small></span></label>`).join('');
-$('#reelqty').innerHTML = REELS.map((r,i) =>
-  `<label class="chip" for="reel-${r.id}"><input type="radio" name="reel" id="reel-${r.id}" value="${r.id}"${i===0?' checked':''}><span>${r.name}<small>${r.sub}</small></span></label>`).join('');
-$('#plats').innerHTML = PLATFORMS.map(p =>
-  `<label class="chip chip--plat" for="plat-${p.id}"><input type="checkbox" name="plat" id="plat-${p.id}" value="${p.id}"${p.id==='google'||p.id==='instagram'?' checked':''}><span><svg class="ic" aria-hidden="true"><use href="#${p.icon}"/></svg>${p.name}</span></label>`).join('');
+const chips = (sel, nome, tipo, L) => { $(sel).innerHTML = L.map((k,i) =>
+  `<label class="chip" for="${nome}-${k.id}"><input type="${tipo}" name="${nome}" id="${nome}-${k.id}" value="${k.id}"${tipo === 'radio' && i === 0 ? ' checked' : ''}><span>${k.name}${k.sub ? `<small>${k.sub}</small>` : ''}</span></label>`).join(''); };
+chips('#kinds', 'kind', 'checkbox', KINDS);
+chips('#falas', 'fala', 'radio', FALAS);
+chips('#horas', 'hora', 'radio', HORAS);
 
 const form = $('#order');
-const platInputs = () => [...form.querySelectorAll('input[name="plat"]')];
-
-function read(){
-  const kind = form.querySelector('input[name="kind"]:checked').value;
-  const qty = +form.querySelector('input[name="qty"]:checked').value;
-  const plats = platInputs().filter(i => i.checked).map(i => PLATFORMS.find(p => p.id === i.value).name);
-  const reel = form.querySelector('input[name="reel"]:checked').value;
-  const pay = form.querySelector('input[name="pay"]:checked').value;
-  const google = form.querySelector('input[name="google"]:checked').value;
-  const redes = form.querySelector('input[name="redes"]:checked').value;
-  const reelsN = Math.max(0, Math.round(+$('#reels-n').value || 0));
-  return {kind, qty, plats, reel, reelsN, pay, google, redes, biz: $('#biz').value.trim(), loc: $('#loc').value.trim()};
-}
-
-function limitPlatforms(kind){
-  const inputs = platInputs();
-  if (kind === 'completo'){
-    let on = inputs.filter(i => i.checked);
-    on.slice(CONFIG.completoCards).forEach(i => { i.checked = false; });
-    on = inputs.filter(i => i.checked);
-    inputs.forEach(i => { i.disabled = !i.checked && on.length >= CONFIG.completoCards; });
-    $('#plat-hint').textContent = 'O pack inclui ' + CONFIG.completoCards + ' cartões: escolha até ' + CONFIG.completoCards + ' plataformas.';
-  } else {
-    inputs.forEach(i => { i.disabled = false; });
-    $('#plat-hint').textContent = 'Escolha uma ou mais. Pode misturar no mesmo pack.';
-  }
-}
+const kind = id => document.getElementById('kind-' + id);
+let nota = '';                         // ex.: "por mês" ou "pack completo", quando se vem de um botão da tabela de preços
+const escolha = (nome, L) => L.find(k => k.id === form.querySelector('input[name="' + nome + '"]:checked').value).msg;
 
 function render(){
-  const s = read();
-  limitPlatforms(s.kind);
-  const st = read();
-  $('#f-pay').hidden = st.kind !== 'site';
-  $('#pay-hint').textContent = st.pay === 'mes'
-    ? 'Mínimo ' + CONFIG.minMonths + ' meses. Domínio, cópias de segurança, verificação e resumo mensal das visitas incluídos.'
-    : 'Orçamento à medida, com ' + CONFIG.maintMonths + ' meses de alterações incluídos.';
-  $('#f-qty').hidden = st.kind !== 'cartoes';
-  const comCartoes = st.kind === 'cartoes' || st.kind === 'completo';
-  $('#f-plat').hidden = !comCartoes;
-  $('#f-google').hidden = st.kind !== 'google';
-  $('#google-hint').textContent = GOOGLES.find(g => g.id === st.google).hint;
-  $('#f-redes').hidden = st.kind !== 'redes';
-  $('#redes-hint').textContent = REDES.find(r => r.id === st.redes).hint;
-  $('#f-reels').hidden = st.kind !== 'reels';
-  $('#reel-month').hidden = st.reel !== 'mensal';
-  [...form.querySelectorAll('fieldset')].filter(f => !f.hidden).forEach((f,i) => { f.querySelector('legend span').textContent = String(i + 1).padStart(2, '0'); });
-
-  let total, note, lines = [];
-  if (st.kind === 'cartoes'){
-    const price = PACKS.find(([q]) => q === st.qty)[1];
-    if (price == null){
-      total = 'Orçamento'; note = 'à medida';
-      lines.push(st.qty + ' ou mais cartões NFC — pedido de orçamento (quantidade: por indicar)');
-    } else {
-      total = eur(price); note = 'total';
-      lines.push('Pack de ' + cards(st.qty) + ' NFC — ' + eur(price));
-    }
-  } else if (st.kind === 'site' && st.pay === 'mes'){
-    total = eur(CONFIG.entry); note = '+ ' + eur(CONFIG.month) + '/mês · mínimo ' + CONFIG.minMonths + ' meses';
-    lines.push('Site por mês — ' + eur(CONFIG.entry) + ' na publicação + ' + eur(CONFIG.month) + '/mês (mínimo ' + CONFIG.minMonths + ' meses)');
-  } else if (st.kind === 'site'){
-    total = eur(CONFIG.site); note = 'desde · orçamento à medida';
-    lines.push('Site profissional — desde ' + eur(CONFIG.site) + ' (orçamento à medida)');
-  } else if (st.kind === 'google'){
-    const minimo = ' (mínimo ' + CONFIG.minServ + ' meses)';
-    if (st.google === 'dia'){ total = eur(CONFIG.googleMonth); note = '/mês · mínimo ' + CONFIG.minServ + ' meses'; }
-    else if (st.google === 'dois'){ total = eur(CONFIG.google); note = '+ ' + eur(CONFIG.googleMonth) + '/mês · mínimo ' + CONFIG.minServ + ' meses'; }
-    else { total = eur(CONFIG.google); note = 'pagamento único'; }
-    if (st.google !== 'dia') lines.push('Google em ordem, com 1 cartão NFC — ' + eur(CONFIG.google));
-    if (st.google !== 'ordem') lines.push('Google em dia — ' + eur(CONFIG.googleMonth) + '/mês' + minimo);
-  } else if (st.kind === 'redes'){
-    const v = st.redes === 'tudo' ? CONFIG.socialGoogle : CONFIG.social;
-    total = eur(v); note = '/mês · mínimo ' + CONFIG.minServ + ' meses';
-    lines.push(REDES.find(r => r.id === st.redes).name + ': 4 reels + 4 publicações por mês — ' + eur(v) + '/mês (mínimo ' + CONFIG.minServ + ' meses)');
-  } else if (st.kind === 'reels'){
-    if (st.reel === '4'){
-      total = eur(CONFIG.reelPack); note = '/mês';
-      lines.push('4 reels por mês — ' + eur(CONFIG.reelPack) + '/mês');
-    } else if (st.reel === 'mensal'){
-      total = 'A combinar'; note = 'preço por WhatsApp';
-      lines.push('Reels por mês: ' + (st.reelsN ? st.reelsN : 'quantidade por indicar') + ' — pedido de preço');
-    } else {
-      total = eur(CONFIG.reel); note = 'total';
-      lines.push('Edição de 1 reel — ' + eur(CONFIG.reel));
-    }
-  } else {
-    total = eur(CONFIG.completo); note = 'desde · orçamento à medida';
-    lines.push('Pack completo: site + Google em ordem + ' + CONFIG.completoCards + ' cartões NFC — desde ' + eur(CONFIG.completo));
-  }
-  if (comCartoes) lines.push('Plataformas: ' + (st.plats.length ? st.plats.join(', ') : 'a combinar'));
-
-  const msg = 'Olá! Vi o vosso site e gostava de encomendar:\n'
-    + lines.map(l => '• ' + l).join('\n')
-    + '\n\nNegócio: ' + (st.biz || '(por indicar)')
-    + '\nLocalidade: ' + (st.loc || '(por indicar)');
-
-  $('#sum-total').textContent = total;
-  $('#sum-note').textContent = note;
-  $('#sum-list').innerHTML = lines.map(l => `<li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>${l.replace(/</g,'&lt;')}</span></li>`).join('');
+  const que = KINDS.filter(k => kind(k.id).checked).map(k => k.msg);
+  const tel = form.querySelector('input[name="fala"]:checked').value === 'telefone';
+  $('#horas').hidden = !tel;
+  const msg = PEDIDO
+    + '\n\nNegócio: ' + $('#biz').value.trim()
+    + '\nLocalidade: ' + $('#loc').value.trim()
+    + '\nO que procuro: ' + (que.join(', ') || 'ainda não sei') + (nota ? ' (' + nota + ')' : '')
+    + '\nPrefiro falar: ' + escolha('fala', FALAS) + (tel ? ', ' + escolha('hora', HORAS) : '');
   $('#sum-msg').textContent = msg;
   $('#send-wa').href = waLink(msg);
   setStatus($('#status'), '');
 }
 
-form.addEventListener('change', render);
-form.addEventListener('input', e => { if (e.target.matches('input[type="text"], input[type="number"]')) render(); });
+form.addEventListener('change', e => {
+  if (e.target.name === 'kind'){
+    nota = '';
+    if (e.target.checked) KINDS.forEach(k => { if ((k.id === 'naosei') !== (e.target.value === 'naosei')) kind(k.id).checked = false; });
+  }
+  render();
+});
+form.addEventListener('input', e => { if (e.target.matches('input[type="text"]')) render(); });
 form.addEventListener('submit', e => e.preventDefault());
 
 document.querySelectorAll('[data-pick]').forEach(a => {
   a.addEventListener('click', () => {
-    const r = document.getElementById('kind-' + a.dataset.pick);
-    const p = a.dataset.pay && document.getElementById('pay-' + a.dataset.pay);
-    if (p) p.checked = true;
-    const q = a.dataset.r && document.getElementById('redes-' + a.dataset.r);
-    if (q) q.checked = true;
-    if (r){ r.checked = true; render(); }
+    const quer = a.dataset.pick.split(' ');
+    KINDS.forEach(k => { kind(k.id).checked = quer.includes(k.id); });
+    nota = a.dataset.nota || '';
+    render();
   });
 });
 
